@@ -1,3 +1,4 @@
+
 {
   "name": "react-auth-otp",
   "version": "0.1.0",
@@ -17,6 +18,9 @@
     "react-toastify": "^11.0.3",
     "tw-elements-react": "^1.0.0-alpha-end",
     "web-vitals": "^4.2.4"
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3"
   },
   "scripts": {
     "start": "react-scripts start",
